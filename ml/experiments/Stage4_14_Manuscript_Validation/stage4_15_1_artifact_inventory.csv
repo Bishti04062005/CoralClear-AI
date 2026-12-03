@@ -1,0 +1,26 @@
+Category,File,Exists,Size_Bytes
+Models,ml/models/coral_efficientnetb0_stage1.keras,True,17079931
+Models,ml/models/stage2_test_labels.npy,True,12648
+Models,ml/models/stage2_test_probabilities.npy,True,6388
+Models,ml/models/stage4_6_no_augmentation_test_probabilities.npy,True,6388
+Models,ml/models/stage4_6_A2_test_probabilities.npy,True,6388
+Stage 1 outputs,ml/models/test_labels.npy,True,12648
+Stage 1 outputs,ml/models/test_predictions.npy,True,12648
+Stage 1 outputs,ml/models/test_probabilities.npy,True,6388
+Enhancement outputs,ml/experiments/E1_CLAHE/test_metrics.json,True,448
+Enhancement outputs,ml/experiments/E2_LAB/test_metrics.json,True,367
+Enhancement outputs,ml/experiments/E3_DCP/test_metrics.json,True,368
+Statistical analysis,ml/experiments/Stage4_11_Statistical_Strengthening/paired_bootstrap_difference_confidence_intervals.csv,True,1537
+Statistical analysis,ml/experiments/Stage4_11_Statistical_Strengthening/paired_permutation_tests.csv,True,1854
+Statistical analysis,ml/experiments/Stage4_11_Statistical_Strengthening/mcnemar_exact_tests.csv,True,324
+Statistical analysis,ml/experiments/Stage4_12_Training_Statistical_Comparison/paired_bootstrap_difference_confidence_intervals.csv,True,1402
+Statistical analysis,ml/experiments/Stage4_12_Training_Statistical_Comparison/paired_permutation_tests.csv,True,1988
+Statistical analysis,ml/experiments/Stage4_12_Training_Statistical_Comparison/mcnemar_exact_tests.csv,True,313
+Figures,ml/experiments/Stage4_14_Manuscript_Validation/figures/Figure_7_Actual_ROC_Curves.png,True,264609
+Figures,ml/experiments/Stage4_14_Manuscript_Validation/figures/Figure_8_Confusion_Matrices.png,True,363669
+Manuscript tables,ml/experiments/Stage4_14_Manuscript_Validation/final_manuscript_tables/Table_1_Test_Performance.csv,True,1104
+Manuscript tables,ml/experiments/Stage4_14_Manuscript_Validation/final_manuscript_tables/Table_2_Training_Comparisons.csv,True,2272
+Manuscript tables,ml/experiments/Stage4_14_Manuscript_Validation/final_manuscript_tables/Table_3_Enhancement_Comparisons.csv,True,2183
+Manuscript tables,ml/experiments/Stage4_14_Manuscript_Validation/final_manuscript_tables/Table_4_McNemar_Tests.csv,True,635
+Manuscript tables,ml/experiments/Stage4_14_Manuscript_Validation/final_manuscript_tables/CoralClear_AI_Final_Manuscript_Tables.md,True,7929
+Numerical audit,ml/experiments/Stage4_14_Manuscript_Validation/audit/metric_crosscheck.csv,True,2466

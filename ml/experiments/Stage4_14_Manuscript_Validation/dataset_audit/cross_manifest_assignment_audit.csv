@@ -1,0 +1,4 @@
+Manifest,Same_Source_Set_As_E1,Same_Split_Assignments,Same_Labels,Common_Sources
+E1_CLAHE,True,True,True,10419
+E2_LAB,True,True,True,10419
+E3_DCP,True,True,True,10419

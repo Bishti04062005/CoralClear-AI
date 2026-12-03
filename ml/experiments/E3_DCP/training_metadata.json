@@ -1,0 +1,34 @@
+{
+    "experiment": "E3_DCP",
+    "architecture": "EfficientNetB0",
+    "pretrained_weights": "ImageNet",
+    "preprocessing": "Dark Channel Prior Dehazing",
+    "dcp_parameters": {
+        "patch_size": 15,
+        "omega": 0.75,
+        "minimum_transmission": 0.25
+    },
+    "image_size": [
+        224,
+        224
+    ],
+    "batch_size": 32,
+    "maximum_epochs": 10,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "loss": "BinaryCrossentropy",
+    "class_weights": {
+        "0": 0.8029068487117375,
+        "1": 1.3253362413667757
+    },
+    "augmentation": [
+        "RandomFlip(horizontal)",
+        "RandomRotation(0.05)",
+        "RandomZoom(0.10)",
+        "RandomContrast(0.10)"
+    ],
+    "best_epoch": 10,
+    "best_validation_loss": 0.38811203837394714,
+    "model_path": "ml\\models\\coral_efficientnetb0_E3_DCP.keras",
+    "history_path": "ml\\experiments\\E3_DCP\\training_history.csv"
+}

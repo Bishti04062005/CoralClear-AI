@@ -1,0 +1,28 @@
+{
+    "experiment": "E1_CLAHE",
+    "architecture": "EfficientNetB0",
+    "pretrained_weights": "ImageNet",
+    "image_size": [
+        224,
+        224
+    ],
+    "batch_size": 32,
+    "maximum_epochs": 10,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "loss": "BinaryCrossentropy",
+    "class_weights": {
+        "0": 0.8029068487117375,
+        "1": 1.3253362413667757
+    },
+    "augmentation": [
+        "RandomFlip(horizontal)",
+        "RandomRotation(0.05)",
+        "RandomZoom(0.10)",
+        "RandomContrast(0.10)"
+    ],
+    "best_epoch": 7,
+    "best_validation_loss": 0.3889034688472748,
+    "model_path": "ml\\models\\coral_efficientnetb0_E1_CLAHE.keras",
+    "history_path": "ml\\experiments\\E1_CLAHE\\training_history.csv"
+}

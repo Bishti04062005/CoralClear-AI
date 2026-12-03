@@ -1,0 +1,217 @@
+Table,Comparison,Metric,Field,Actual,Expected,Status
+Table 2,A1 - A2,accuracy,Difference (pp),3.258785942492,3.258785942492,PASS
+Table 2,A1 - A2,accuracy,95% CI lower (pp),1.98083067092651,1.98083067092651,PASS
+Table 2,A1 - A2,accuracy,95% CI upper (pp),4.5367412140575,4.5367412140575,PASS
+Table 2,A1 - A2,accuracy,Raw permutation p-value,1.999960000799984e-05,1.999960000799984e-05,PASS
+Table 2,A1 - A2,accuracy,Holm-adjusted p-value,0.0002399952000959,0.0002399952000959,PASS
+Table 2,A1 - A2,,Significant after correction,True,True,PASS
+Table 2,A1 - A2,f1,Difference (pp),3.83690987124464,3.83690987124464,PASS
+Table 2,A1 - A2,f1,95% CI lower (pp),2.21100561011298,2.21100561011298,PASS
+Table 2,A1 - A2,f1,95% CI upper (pp),5.48982483589918,5.48982483589918,PASS
+Table 2,A1 - A2,f1,Raw permutation p-value,1.999960000799984e-05,1.999960000799984e-05,PASS
+Table 2,A1 - A2,f1,Holm-adjusted p-value,0.0002399952000959,0.0002399952000959,PASS
+Table 2,A1 - A2,,Significant after correction,True,True,PASS
+Table 2,A1 - A2,precision,Difference (pp),6.31983659738074,6.31983659738074,PASS
+Table 2,A1 - A2,precision,95% CI lower (pp),4.16693242762016,4.16693242762016,PASS
+Table 2,A1 - A2,precision,95% CI upper (pp),8.54814104472348,8.54814104472348,PASS
+Table 2,A1 - A2,precision,Raw permutation p-value,1.999960000799984e-05,1.999960000799984e-05,PASS
+Table 2,A1 - A2,precision,Holm-adjusted p-value,0.0002399952000959,0.0002399952000959,PASS
+Table 2,A1 - A2,,Significant after correction,True,True,PASS
+Table 2,A1 - A2,recall,Difference (pp),1.35363790186124,1.35363790186124,PASS
+Table 2,A1 - A2,recall,95% CI lower (pp),-0.8460236886632799,-0.8460236886632799,PASS
+Table 2,A1 - A2,recall,95% CI upper (pp),3.55329949238578,3.55329949238578,PASS
+Table 2,A1 - A2,recall,Raw permutation p-value,0.2891742165156697,0.2891742165156697,PASS
+Table 2,A1 - A2,recall,Holm-adjusted p-value,0.2891742165156697,0.2891742165156697,PASS
+Table 2,A1 - A2,,Significant after correction,False,False,PASS
+Table 2,A1 - A2,roc_auc,Difference (pp),2.77137903598467,2.77137903598467,PASS
+Table 2,A1 - A2,roc_auc,95% CI lower (pp),2.12026218048273,2.12026218048273,PASS
+Table 2,A1 - A2,roc_auc,95% CI upper (pp),3.4608839992078297,3.4608839992078297,PASS
+Table 2,A1 - A2,roc_auc,Raw permutation p-value,1.999960000799984e-05,1.999960000799984e-05,PASS
+Table 2,A1 - A2,roc_auc,Holm-adjusted p-value,0.0002399952000959,0.0002399952000959,PASS
+Table 2,A1 - A2,,Significant after correction,True,True,PASS
+Table 2,Stage 2 - A1,accuracy,Difference (pp),-0.70287539936101,-0.70287539936101,PASS
+Table 2,Stage 2 - A1,accuracy,95% CI lower (pp),-1.66134185303514,-1.66134185303514,PASS
+Table 2,Stage 2 - A1,accuracy,95% CI upper (pp),0.25559105431309,0.25559105431309,PASS
+Table 2,Stage 2 - A1,accuracy,Raw permutation p-value,0.2067358652826943,0.2067358652826943,PASS
+Table 2,Stage 2 - A1,accuracy,Holm-adjusted p-value,0.4134717305653887,0.4134717305653887,PASS
+Table 2,Stage 2 - A1,,Significant after correction,False,False,PASS
+Table 2,Stage 2 - A1,f1,Difference (pp),-0.16915742824789,-0.16915742824789,PASS
+Table 2,Stage 2 - A1,f1,95% CI lower (pp),-1.4207770927202898,-1.4207770927202898,PASS
+Table 2,Stage 2 - A1,f1,95% CI upper (pp),1.10433559038592,1.10433559038592,PASS
+Table 2,Stage 2 - A1,f1,Raw permutation p-value,0.7682646347073059,0.7682646347073059,PASS
+Table 2,Stage 2 - A1,f1,Holm-adjusted p-value,0.7682646347073059,0.7682646347073059,PASS
+Table 2,Stage 2 - A1,,Significant after correction,False,False,PASS
+Table 2,Stage 2 - A1,precision,Difference (pp),-4.53344564842822,-4.53344564842822,PASS
+Table 2,Stage 2 - A1,precision,95% CI lower (pp),-6.175462883464951,-6.1754628834649505,PASS
+Table 2,Stage 2 - A1,precision,95% CI upper (pp),-2.99649206163969,-2.99649206163969,PASS
+Table 2,Stage 2 - A1,precision,Raw permutation p-value,1.999960000799984e-05,1.999960000799984e-05,PASS
+Table 2,Stage 2 - A1,precision,Holm-adjusted p-value,0.0002399952000959,0.0002399952000959,PASS
+Table 2,Stage 2 - A1,,Significant after correction,True,True,PASS
+Table 2,Stage 2 - A1,recall,Difference (pp),4.39932318104906,4.39932318104906,PASS
+Table 2,Stage 2 - A1,recall,95% CI lower (pp),2.87648054145515,2.87648054145515,PASS
+Table 2,Stage 2 - A1,recall,95% CI upper (pp),6.09137055837563,6.09137055837563,PASS
+Table 2,Stage 2 - A1,recall,Raw permutation p-value,1.999960000799984e-05,1.999960000799984e-05,PASS
+Table 2,Stage 2 - A1,recall,Holm-adjusted p-value,5.9998800023999525e-05,5.9998800023999525e-05,PASS
+Table 2,Stage 2 - A1,,Significant after correction,True,True,PASS
+Table 2,Stage 2 - A1,roc_auc,Difference (pp),0.25988735898158,0.25988735898158,PASS
+Table 2,Stage 2 - A1,roc_auc,95% CI lower (pp),0.07886521643959,0.07886521643959,PASS
+Table 2,Stage 2 - A1,roc_auc,95% CI upper (pp),0.45237077726471,0.45237077726471,PASS
+Table 2,Stage 2 - A1,roc_auc,Raw permutation p-value,0.0468590628187436,0.0468590628187436,PASS
+Table 2,Stage 2 - A1,roc_auc,Holm-adjusted p-value,0.1874362512749745,0.1874362512749745,PASS
+Table 2,Stage 2 - A1,,Significant after correction,False,False,PASS
+Table 2,Stage 2 - A2,accuracy,Difference (pp),2.55591054313099,2.55591054313099,PASS
+Table 2,Stage 2 - A2,accuracy,95% CI lower (pp),1.15015974440894,1.15015974440894,PASS
+Table 2,Stage 2 - A2,accuracy,95% CI upper (pp),3.96166134185304,3.96166134185304,PASS
+Table 2,Stage 2 - A2,accuracy,Raw permutation p-value,0.0006199876002479,0.0006199876002479,PASS
+Table 2,Stage 2 - A2,accuracy,Holm-adjusted p-value,0.0030999380012399,0.0030999380012399,PASS
+Table 2,Stage 2 - A2,,Significant after correction,True,True,PASS
+Table 2,Stage 2 - A2,f1,Difference (pp),3.66775244299675,3.66775244299675,PASS
+Table 2,Stage 2 - A2,f1,95% CI lower (pp),1.8428461165113896,1.8428461165113899,PASS
+Table 2,Stage 2 - A2,f1,95% CI upper (pp),5.49758007554217,5.49758007554217,PASS
+Table 2,Stage 2 - A2,f1,Raw permutation p-value,5.999880002399952e-05,5.999880002399952e-05,PASS
+Table 2,Stage 2 - A2,f1,Holm-adjusted p-value,0.0003599928001439,0.0003599928001439,PASS
+Table 2,Stage 2 - A2,,Significant after correction,True,True,PASS
+Table 2,Stage 2 - A2,precision,Difference (pp),1.7863909489525198,1.7863909489525198,PASS
+Table 2,Stage 2 - A2,precision,95% CI lower (pp),-0.53525651695135,-0.53525651695135,PASS
+Table 2,Stage 2 - A2,precision,95% CI upper (pp),4.061229132860699,4.061229132860699,PASS
+Table 2,Stage 2 - A2,precision,Raw permutation p-value,0.1288974220515589,0.1288974220515589,PASS
+Table 2,Stage 2 - A2,precision,Holm-adjusted p-value,0.3866922661546769,0.3866922661546769,PASS
+Table 2,Stage 2 - A2,,Significant after correction,False,False,PASS
+Table 2,Stage 2 - A2,recall,Difference (pp),5.75296108291031,5.75296108291031,PASS
+Table 2,Stage 2 - A2,recall,95% CI lower (pp),3.3840947546531304,3.3840947546531304,PASS
+Table 2,Stage 2 - A2,recall,95% CI upper (pp),8.12182741116751,8.12182741116751,PASS
+Table 2,Stage 2 - A2,recall,Raw permutation p-value,1.999960000799984e-05,1.999960000799984e-05,PASS
+Table 2,Stage 2 - A2,recall,Holm-adjusted p-value,5.9998800023999525e-05,5.9998800023999525e-05,PASS
+Table 2,Stage 2 - A2,,Significant after correction,True,True,PASS
+Table 2,Stage 2 - A2,roc_auc,Difference (pp),3.03126639496625,3.03126639496625,PASS
+Table 2,Stage 2 - A2,roc_auc,95% CI lower (pp),2.30997039785695,2.30997039785695,PASS
+Table 2,Stage 2 - A2,roc_auc,95% CI upper (pp),3.79391679435196,3.79391679435196,PASS
+Table 2,Stage 2 - A2,roc_auc,Raw permutation p-value,1.999960000799984e-05,1.999960000799984e-05,PASS
+Table 2,Stage 2 - A2,roc_auc,Holm-adjusted p-value,0.0002399952000959,0.0002399952000959,PASS
+Table 2,Stage 2 - A2,,Significant after correction,True,True,PASS
+Table 3,E1_CLAHE vs E2_LAB,accuracy,Difference (pp),-0.95846645367412,-0.95846645367412,PASS
+Table 3,E1_CLAHE vs E2_LAB,accuracy,95% CI lower (pp),-2.30031948881789,-2.30031948881789,PASS
+Table 3,E1_CLAHE vs E2_LAB,accuracy,95% CI upper (pp),0.44728434504792,0.44728434504792,PASS
+Table 3,E1_CLAHE vs E2_LAB,accuracy,Raw permutation p-value,0.2060358792824143,0.2060358792824143,PASS
+Table 3,E1_CLAHE vs E2_LAB,accuracy,Holm-adjusted p-value,1.0,1.0,PASS
+Table 3,E1_CLAHE vs E2_LAB,,Significant after correction,False,False,PASS
+Table 3,E1_CLAHE vs E2_LAB,f1,Difference (pp),-1.67604629042484,-1.6760462904248399,PASS
+Table 3,E1_CLAHE vs E2_LAB,f1,95% CI lower (pp),-3.4101125359357902,-3.4101125359357902,PASS
+Table 3,E1_CLAHE vs E2_LAB,f1,95% CI upper (pp),0.07325350944303,0.07325350944303001,PASS
+Table 3,E1_CLAHE vs E2_LAB,f1,Raw permutation p-value,0.0626587468250635,0.0626587468250635,PASS
+Table 3,E1_CLAHE vs E2_LAB,f1,Holm-adjusted p-value,0.6892462150756986,0.6892462150756986,PASS
+Table 3,E1_CLAHE vs E2_LAB,,Significant after correction,False,False,PASS
+Table 3,E1_CLAHE vs E2_LAB,precision,Difference (pp),0.07706422018348,0.07706422018348001,PASS
+Table 3,E1_CLAHE vs E2_LAB,precision,95% CI lower (pp),-1.94140032460685,-1.94140032460685,PASS
+Table 3,E1_CLAHE vs E2_LAB,precision,95% CI upper (pp),2.19680586811396,2.19680586811396,PASS
+Table 3,E1_CLAHE vs E2_LAB,precision,Raw permutation p-value,0.9467210655786884,0.9467210655786884,PASS
+Table 3,E1_CLAHE vs E2_LAB,precision,Holm-adjusted p-value,1.0,1.0,PASS
+Table 3,E1_CLAHE vs E2_LAB,,Significant after correction,False,False,PASS
+Table 3,E1_CLAHE vs E2_LAB,recall,Difference (pp),-3.72250423011844,-3.7225042301184397,PASS
+Table 3,E1_CLAHE vs E2_LAB,recall,95% CI lower (pp),-6.09137055837563,-6.09137055837563,PASS
+Table 3,E1_CLAHE vs E2_LAB,recall,95% CI upper (pp),-1.35363790186124,-1.35363790186124,PASS
+Table 3,E1_CLAHE vs E2_LAB,recall,Raw permutation p-value,0.0032999340013199,0.0032999340013199,PASS
+Table 3,E1_CLAHE vs E2_LAB,recall,Holm-adjusted p-value,0.0098998020039599,0.0098998020039599,PASS
+Table 3,E1_CLAHE vs E2_LAB,,Significant after correction,True,True,PASS
+Table 3,E1_CLAHE vs E2_LAB,roc_auc,Difference (pp),-0.72320259053496,-0.72320259053496,PASS
+Table 3,E1_CLAHE vs E2_LAB,roc_auc,95% CI lower (pp),-1.38144202739936,-1.38144202739936,PASS
+Table 3,E1_CLAHE vs E2_LAB,roc_auc,95% CI upper (pp),-0.0363077927989,-0.0363077927989,PASS
+Table 3,E1_CLAHE vs E2_LAB,roc_auc,Raw permutation p-value,0.0342793144137117,0.0342793144137117,PASS
+Table 3,E1_CLAHE vs E2_LAB,roc_auc,Holm-adjusted p-value,0.4113517729645407,0.4113517729645407,PASS
+Table 3,E1_CLAHE vs E2_LAB,,Significant after correction,False,False,PASS
+Table 3,E1_CLAHE vs E3_DCP,accuracy,Difference (pp),0.0,0.0,PASS
+Table 3,E1_CLAHE vs E3_DCP,accuracy,95% CI lower (pp),-1.46964856230032,-1.46964856230032,PASS
+Table 3,E1_CLAHE vs E3_DCP,accuracy,95% CI upper (pp),1.53354632587859,1.53354632587859,PASS
+Table 3,E1_CLAHE vs E3_DCP,accuracy,Raw permutation p-value,1.0,1.0,PASS
+Table 3,E1_CLAHE vs E3_DCP,accuracy,Holm-adjusted p-value,1.0,1.0,PASS
+Table 3,E1_CLAHE vs E3_DCP,,Significant after correction,False,False,PASS
+Table 3,E1_CLAHE vs E3_DCP,f1,Difference (pp),-0.48708498775028,-0.48708498775028,PASS
+Table 3,E1_CLAHE vs E3_DCP,f1,95% CI lower (pp),-2.3981167260793,-2.3981167260793,PASS
+Table 3,E1_CLAHE vs E3_DCP,f1,95% CI upper (pp),1.45988222780636,1.4598822278063601,PASS
+Table 3,E1_CLAHE vs E3_DCP,f1,Raw permutation p-value,0.6441071178576429,0.6441071178576429,PASS
+Table 3,E1_CLAHE vs E3_DCP,f1,Holm-adjusted p-value,1.0,1.0,PASS
+Table 3,E1_CLAHE vs E3_DCP,,Significant after correction,False,False,PASS
+Table 3,E1_CLAHE vs E3_DCP,precision,Difference (pp),1.26412213740457,1.26412213740457,PASS
+Table 3,E1_CLAHE vs E3_DCP,precision,95% CI lower (pp),-0.9562902772593,-0.9562902772592999,PASS
+Table 3,E1_CLAHE vs E3_DCP,precision,95% CI upper (pp),3.50175196137666,3.5017519613766597,PASS
+Table 3,E1_CLAHE vs E3_DCP,precision,Raw permutation p-value,0.2658946821063578,0.2658946821063578,PASS
+Table 3,E1_CLAHE vs E3_DCP,precision,Holm-adjusted p-value,1.0,1.0,PASS
+Table 3,E1_CLAHE vs E3_DCP,,Significant after correction,False,False,PASS
+Table 3,E1_CLAHE vs E3_DCP,recall,Difference (pp),-2.53807106598984,-2.5380710659898402,PASS
+Table 3,E1_CLAHE vs E3_DCP,recall,95% CI lower (pp),-5.07614213197969,-5.07614213197969,PASS
+Table 3,E1_CLAHE vs E3_DCP,recall,95% CI upper (pp),0.16920473773265,0.16920473773265,PASS
+Table 3,E1_CLAHE vs E3_DCP,recall,Raw permutation p-value,0.0783584328313433,0.0783584328313433,PASS
+Table 3,E1_CLAHE vs E3_DCP,recall,Holm-adjusted p-value,0.1567168656626867,0.1567168656626867,PASS
+Table 3,E1_CLAHE vs E3_DCP,,Significant after correction,False,False,PASS
+Table 3,E1_CLAHE vs E3_DCP,roc_auc,Difference (pp),-0.2133299978806,-0.21332999788060003,PASS
+Table 3,E1_CLAHE vs E3_DCP,roc_auc,95% CI lower (pp),-0.991610988927,-0.9916109889270001,PASS
+Table 3,E1_CLAHE vs E3_DCP,roc_auc,95% CI upper (pp),0.5753699399270901,0.5753699399270901,PASS
+Table 3,E1_CLAHE vs E3_DCP,roc_auc,Raw permutation p-value,0.6081478370432591,0.6081478370432591,PASS
+Table 3,E1_CLAHE vs E3_DCP,roc_auc,Holm-adjusted p-value,1.0,1.0,PASS
+Table 3,E1_CLAHE vs E3_DCP,,Significant after correction,False,False,PASS
+Table 3,E2_LAB vs E3_DCP,accuracy,Difference (pp),0.95846645367412,0.95846645367412,PASS
+Table 3,E2_LAB vs E3_DCP,accuracy,95% CI lower (pp),-0.44728434504792,-0.44728434504792,PASS
+Table 3,E2_LAB vs E3_DCP,accuracy,95% CI upper (pp),2.36421725239616,2.36421725239616,PASS
+Table 3,E2_LAB vs E3_DCP,accuracy,Raw permutation p-value,0.2016359672806544,0.2016359672806544,PASS
+Table 3,E2_LAB vs E3_DCP,accuracy,Holm-adjusted p-value,1.0,1.0,PASS
+Table 3,E2_LAB vs E3_DCP,,Significant after correction,False,False,PASS
+Table 3,E2_LAB vs E3_DCP,f1,Difference (pp),1.18896130267456,1.18896130267456,PASS
+Table 3,E2_LAB vs E3_DCP,f1,95% CI lower (pp),-0.51099109151284,-0.51099109151284,PASS
+Table 3,E2_LAB vs E3_DCP,f1,95% CI upper (pp),2.91883008897433,2.91883008897433,PASS
+Table 3,E2_LAB vs E3_DCP,f1,Raw permutation p-value,0.1699166016679666,0.1699166016679666,PASS
+Table 3,E2_LAB vs E3_DCP,f1,Holm-adjusted p-value,1.0,1.0,PASS
+Table 3,E2_LAB vs E3_DCP,,Significant after correction,False,False,PASS
+Table 3,E2_LAB vs E3_DCP,precision,Difference (pp),1.18705791722109,1.18705791722109,PASS
+Table 3,E2_LAB vs E3_DCP,precision,95% CI lower (pp),-0.85504224237935,-0.85504224237935,PASS
+Table 3,E2_LAB vs E3_DCP,precision,95% CI upper (pp),3.2652053705331,3.2652053705331,PASS
+Table 3,E2_LAB vs E3_DCP,precision,Raw permutation p-value,0.2602947941041179,0.2602947941041179,PASS
+Table 3,E2_LAB vs E3_DCP,precision,Holm-adjusted p-value,1.0,1.0,PASS
+Table 3,E2_LAB vs E3_DCP,,Significant after correction,False,False,PASS
+Table 3,E2_LAB vs E3_DCP,recall,Difference (pp),1.18443316412859,1.1844331641285901,PASS
+Table 3,E2_LAB vs E3_DCP,recall,95% CI lower (pp),-1.01522842639594,-1.0152284263959401,PASS
+Table 3,E2_LAB vs E3_DCP,recall,95% CI upper (pp),3.55329949238578,3.55329949238578,PASS
+Table 3,E2_LAB vs E3_DCP,recall,Raw permutation p-value,0.3841723165536689,0.3841723165536689,PASS
+Table 3,E2_LAB vs E3_DCP,recall,Holm-adjusted p-value,0.3841723165536689,0.3841723165536689,PASS
+Table 3,E2_LAB vs E3_DCP,,Significant after correction,False,False,PASS
+Table 3,E2_LAB vs E3_DCP,roc_auc,Difference (pp),0.50987259265435,0.50987259265435,PASS
+Table 3,E2_LAB vs E3_DCP,roc_auc,95% CI lower (pp),-0.13585021037672,-0.13585021037672002,PASS
+Table 3,E2_LAB vs E3_DCP,roc_auc,95% CI upper (pp),1.1582099042099498,1.1582099042099498,PASS
+Table 3,E2_LAB vs E3_DCP,roc_auc,Raw permutation p-value,0.1640767184656306,0.1640767184656306,PASS
+Table 3,E2_LAB vs E3_DCP,roc_auc,Holm-adjusted p-value,1.0,1.0,PASS
+Table 3,E2_LAB vs E3_DCP,,Significant after correction,False,False,PASS
+Table 4,Stage 2 - A1,,First_Only_Correct,26.0,26.0,PASS
+Table 4,Stage 2 - A1,,Second_Only_Correct,37.0,37.0,PASS
+Table 4,Stage 2 - A1,,Discordant_Pairs,63.0,63.0,PASS
+Table 4,Stage 2 - A1,,Raw_P_Value,0.2073678998568542,0.2073678998568542,PASS
+Table 4,Stage 2 - A1,,Holm_Adjusted_P_Value,0.2073678998568542,0.2073678998568542,PASS
+Table 4,Stage 2 - A1,,Significant,False,False,PASS
+Table 4,Stage 2 - A2,,First_Only_Correct,86.0,86.0,PASS
+Table 4,Stage 2 - A2,,Second_Only_Correct,46.0,46.0,PASS
+Table 4,Stage 2 - A2,,Discordant_Pairs,132.0,132.0,PASS
+Table 4,Stage 2 - A2,,Raw_P_Value,0.0006312889165112,0.0006312889165112,PASS
+Table 4,Stage 2 - A2,,Holm_Adjusted_P_Value,0.0012625778330225,0.0012625778330225,PASS
+Table 4,Stage 2 - A2,,Significant,True,True,PASS
+Table 4,A1 - A2,,First_Only_Correct,80.0,80.0,PASS
+Table 4,A1 - A2,,Second_Only_Correct,29.0,29.0,PASS
+Table 4,A1 - A2,,Discordant_Pairs,109.0,109.0,PASS
+Table 4,A1 - A2,,Raw_P_Value,1.080908243358372e-06,1.080908243358372e-06,PASS
+Table 4,A1 - A2,,Holm_Adjusted_P_Value,3.242724730075116e-06,3.242724730075116e-06,PASS
+Table 4,A1 - A2,,Significant,True,True,PASS
+Table 4,E1_CLAHE vs E2_LAB,,First_Only_Correct,54.0,54.0,PASS
+Table 4,E1_CLAHE vs E2_LAB,,Second_Only_Correct,69.0,69.0,PASS
+Table 4,E1_CLAHE vs E2_LAB,,Discordant_Pairs,123.0,123.0,PASS
+Table 4,E1_CLAHE vs E2_LAB,,Raw_P_Value,0.2066471089849432,0.2066471089849432,PASS
+Table 4,E1_CLAHE vs E2_LAB,,Holm_Adjusted_P_Value,0.6087728716543126,0.6087728716543126,PASS
+Table 4,E1_CLAHE vs E2_LAB,,Significant,False,False,PASS
+Table 4,E1_CLAHE vs E3_DCP,,First_Only_Correct,74.0,74.0,PASS
+Table 4,E1_CLAHE vs E3_DCP,,Second_Only_Correct,74.0,74.0,PASS
+Table 4,E1_CLAHE vs E3_DCP,,Discordant_Pairs,148.0,148.0,PASS
+Table 4,E1_CLAHE vs E3_DCP,,Raw_P_Value,1.0,1.0,PASS
+Table 4,E1_CLAHE vs E3_DCP,,Holm_Adjusted_P_Value,1.0,1.0,PASS
+Table 4,E1_CLAHE vs E3_DCP,,Significant,False,False,PASS
+Table 4,E2_LAB vs E3_DCP,,First_Only_Correct,68.0,68.0,PASS
+Table 4,E2_LAB vs E3_DCP,,Second_Only_Correct,53.0,53.0,PASS
+Table 4,E2_LAB vs E3_DCP,,Discordant_Pairs,121.0,121.0,PASS
+Table 4,E2_LAB vs E3_DCP,,Raw_P_Value,0.2029242905514375,0.2029242905514375,PASS
+Table 4,E2_LAB vs E3_DCP,,Holm_Adjusted_P_Value,0.6087728716543126,0.6087728716543126,PASS
+Table 4,E2_LAB vs E3_DCP,,Significant,False,False,PASS

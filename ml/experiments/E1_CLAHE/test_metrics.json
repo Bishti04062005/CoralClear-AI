@@ -1,0 +1,18 @@
+{
+    "experiment": "E1_CLAHE",
+    "threshold": 0.47,
+    "threshold_source": "validation",
+    "test_samples": 1565,
+    "accuracy": 0.8428115015974441,
+    "precision": 0.776,
+    "recall": 0.8206429780033841,
+    "f1_score": 0.7976973684210527,
+    "specificity": 0.8562628336755647,
+    "roc_auc": 0.9102884819173294,
+    "confusion_matrix": {
+        "TN": 834,
+        "FP": 140,
+        "FN": 106,
+        "TP": 485
+    }
+}

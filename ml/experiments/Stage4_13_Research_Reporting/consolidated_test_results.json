@@ -1,0 +1,79 @@
+[
+    {
+        "model": "Stage 1",
+        "experiment_type": "Baseline",
+        "method": "Frozen EfficientNetB0",
+        "threshold": 0.45,
+        "accuracy": 0.8543,
+        "precision": 0.801,
+        "recall": 0.8173,
+        "f1": 0.809,
+        "roc_auc": 0.9179
+    },
+    {
+        "model": "Stage 2",
+        "experiment_type": "Baseline",
+        "method": "Partially fine-tuned EfficientNetB0",
+        "threshold": 0.35,
+        "accuracy": 0.88754,
+        "precision": 0.825746,
+        "recall": 0.890017,
+        "f1": 0.856678,
+        "roc_auc": 0.951162
+    },
+    {
+        "model": "A1",
+        "experiment_type": "Training ablation",
+        "method": "Fine-tuning without augmentation",
+        "threshold": 0.58,
+        "accuracy": 0.894569,
+        "precision": 0.87108,
+        "recall": 0.846024,
+        "f1": 0.858369,
+        "roc_auc": 0.948563
+    },
+    {
+        "model": "A2",
+        "experiment_type": "Training ablation",
+        "method": "Frozen backbone without augmentation",
+        "threshold": 0.51,
+        "accuracy": 0.861981,
+        "precision": 0.807882,
+        "recall": 0.832487,
+        "f1": 0.82,
+        "roc_auc": 0.920849
+    },
+    {
+        "model": "E1",
+        "experiment_type": "Image enhancement",
+        "method": "CLAHE",
+        "threshold": 0.47,
+        "accuracy": 0.8428115,
+        "precision": 0.776,
+        "recall": 0.820643,
+        "f1": 0.797697,
+        "roc_auc": 0.910288
+    },
+    {
+        "model": "E2",
+        "experiment_type": "Image enhancement",
+        "method": "LAB colour correction",
+        "threshold": 0.45,
+        "accuracy": 0.85239617,
+        "precision": 0.775229,
+        "recall": 0.857868,
+        "f1": 0.814458,
+        "roc_auc": 0.917521
+    },
+    {
+        "model": "E3",
+        "experiment_type": "Image enhancement",
+        "method": "Dark Channel Prior",
+        "threshold": 0.39,
+        "accuracy": 0.8428115,
+        "precision": 0.763359,
+        "recall": 0.846024,
+        "f1": 0.802568,
+        "roc_auc": 0.912422
+    }
+]

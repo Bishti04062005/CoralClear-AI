@@ -1,0 +1,10 @@
+Manifest,Split_1,Split_2,Overlapping_Source_Paths
+E1_CLAHE,train,validation,0
+E1_CLAHE,train,test,0
+E1_CLAHE,validation,test,0
+E2_LAB,train,validation,0
+E2_LAB,train,test,0
+E2_LAB,validation,test,0
+E3_DCP,train,validation,0
+E3_DCP,train,test,0
+E3_DCP,validation,test,0

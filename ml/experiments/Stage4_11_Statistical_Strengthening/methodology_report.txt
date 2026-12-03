@@ -1,0 +1,12 @@
+STAGE 4.11 STATISTICAL METHODOLOGY
+- 1,565 matched test images: 974 healthy and 591 bleached.
+- Image paths, labels, and CSV/NumPy predictions checked before analysis.
+- Metrics use the existing validation-selected thresholds; ROC-AUC uses continuous probabilities.
+- Paired class-stratified bootstrap: 10,000 resamples; same sampled image indices for every model.
+- Paired permutation: model assignments swapped independently within matched images; labels fixed.
+- 50,000 Monte Carlo permutations per pair and metric; two-sided plus-one p-value correction.
+- Primary family: three recall comparisons, Holm corrected.
+- Secondary family: 12 accuracy, precision, F1 and ROC-AUC comparisons, Holm corrected.
+- Supporting family: three exact McNemar tests, Holm corrected.
+- Permutation inference assumes exchangeability of paired model outputs under the null.
+- These comparisons apply to this test set and do not establish external-site generalization.

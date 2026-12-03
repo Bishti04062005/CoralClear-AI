@@ -1,0 +1,7 @@
+Experiment_Family,Comparison,First_Only_Correct,Second_Only_Correct,Discordant_Pairs,Raw_P_Value,Holm_Adjusted_P_Value,Significant
+Training ablations,Stage 2 - A1,26,37,63,0.2073678998568542,0.2073678998568542,False
+Training ablations,Stage 2 - A2,86,46,132,0.0006312889165112,0.0012625778330225,True
+Training ablations,A1 - A2,80,29,109,1.080908243358372e-06,3.242724730075116e-06,True
+Image enhancement,E1_CLAHE vs E2_LAB,54,69,123,0.2066471089849432,0.6087728716543126,False
+Image enhancement,E1_CLAHE vs E3_DCP,74,74,148,1.0,1.0,False
+Image enhancement,E2_LAB vs E3_DCP,68,53,121,0.2029242905514375,0.6087728716543126,False

@@ -1,0 +1,21 @@
+{
+    "experiment": "E3_DCP",
+    "selected_threshold": 0.39,
+    "selection_method": "Maximum validation F1-score; tie-break by highest accuracy; then closest to 0.50",
+    "validation_metrics": {
+        "accuracy": 0.8399487836107554,
+        "precision": 0.7747163695299838,
+        "recall": 0.8115449915110357,
+        "f1": 0.7927031509121062,
+        "specificity": 0.8571428571428571,
+        "roc_auc": 0.8963124916026433
+    },
+    "confusion_matrix": {
+        "tn": 834,
+        "fp": 139,
+        "fn": 111,
+        "tp": 478
+    },
+    "validation_images": 1562,
+    "test_data_used": false
+}

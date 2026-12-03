@@ -1,0 +1,16 @@
+Manifest,Check,Expected,Observed,Pass
+E1_CLAHE,train_count,7292,7292,True
+E1_CLAHE,validation_count,1562,1562,True
+E1_CLAHE,test_count,1565,1565,True
+E1_CLAHE,class_0_count,6488,6488,True
+E1_CLAHE,class_1_count,3931,3931,True
+E2_LAB,train_count,7292,7292,True
+E2_LAB,validation_count,1562,1562,True
+E2_LAB,test_count,1565,1565,True
+E2_LAB,class_0_count,6488,6488,True
+E2_LAB,class_1_count,3931,3931,True
+E3_DCP,train_count,7292,7292,True
+E3_DCP,validation_count,1562,1562,True
+E3_DCP,test_count,1565,1565,True
+E3_DCP,class_0_count,6488,6488,True
+E3_DCP,class_1_count,3931,3931,True

@@ -1,0 +1,89 @@
+﻿# Python environment and cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Node.js
+node_modules/
+.next/
+
+# Local datasets and downloaded data
+ml/data/
+ml/data_cache/
+ml/external_data/
+
+# External validation images and staging data
+ml/external_validation/healthy/
+ml/external_validation/bleached/
+ml/external_validation/staging/
+
+# External audit file containing absolute local paths
+ml/external_validation/metadata/noaa_external_phash_nearest_matches.csv
+
+# Generated experiment images and previews
+ml/experiments/E1_CLAHE/images/
+ml/experiments/E1_CLAHE/previews/
+ml/experiments/E2_LAB/images/
+ml/experiments/E2_LAB/previews/
+ml/experiments/E3_DCP/images/
+ml/experiments/E3_DCP/previews/
+
+# Local manifests containing absolute paths
+ml/experiments/E1_CLAHE/manifest.csv
+ml/experiments/E2_LAB/manifest.csv
+ml/experiments/E3_DCP/manifest.csv
+
+# Local experiment arrays
+ml/experiments/E1_CLAHE/*.npy
+ml/experiments/E2_LAB/*.npy
+ml/experiments/E3_DCP/*.npy
+
+# Previous versions of manuscript figures
+ml/experiments/Stage4_14_Manuscript_Validation/figures/*_previous*.png
+
+# Local Grad-CAM visualizations
+ml/gradcam/
+
+# External validation records (retain locally)
+ml/external_validation/
+
+# Local model evaluation and experiment artifacts
+ml/models/*.npy
+ml/models/*.csv
+ml/models/*.png
+ml/models/*.json
+
+# Keep the class mapping required by inference
+!ml/models/class_names.json
+
+# Local experiment metadata and predictions containing machine-specific paths
+ml/experiments/E1_CLAHE/experiment_metadata.json
+ml/experiments/E2_LAB/preview_metadata.json
+ml/experiments/E2_LAB/test_predictions.csv
+ml/experiments/E3_DCP/dataset_metadata.json
+
+# Prediction exports containing local image paths
+ml/experiments/E1_CLAHE/test_predictions.csv
+ml/experiments/E3_DCP/test_predictions.csv
+
+# Model checkpoints: keep local until redistribution permissions are confirmed
+ml/models/*.keras
+
+# Backup scripts
+ml/src/*_backup.py

@@ -1,0 +1,8 @@
+model,experiment_type,method,threshold,accuracy_percent,precision_percent,recall_percent,f1_percent,roc_auc_percent
+Stage 1,Baseline,Frozen EfficientNetB0,0.4500,85.4300,80.1000,81.7300,80.9000,91.7900
+Stage 2,Baseline,Partially fine-tuned EfficientNetB0,0.3500,88.7540,82.5746,89.0017,85.6678,95.1162
+A1,Training ablation,Fine-tuning without augmentation,0.5800,89.4569,87.1080,84.6024,85.8369,94.8563
+A2,Training ablation,Frozen backbone without augmentation,0.5100,86.1981,80.7882,83.2487,82.0000,92.0849
+E1,Image enhancement,CLAHE,0.4700,84.2812,77.6000,82.0643,79.7697,91.0288
+E2,Image enhancement,LAB colour correction,0.4500,85.2396,77.5229,85.7868,81.4458,91.7521
+E3,Image enhancement,Dark Channel Prior,0.3900,84.2812,76.3359,84.6024,80.2568,91.2422

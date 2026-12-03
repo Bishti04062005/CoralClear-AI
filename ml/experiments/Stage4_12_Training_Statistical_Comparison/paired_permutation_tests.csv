@@ -1,0 +1,16 @@
+comparison,metric,difference_first_minus_second,p_raw,p_holm,correction_family,significant_holm_0.05
+Stage 2 - A1,accuracy,-0.007028753993610137,0.20673586528269436,0.4134717305653887,Secondary metrics family (12 tests),False
+Stage 2 - A1,precision,-0.04533445648428225,1.999960000799984e-05,0.0002399952000959981,Secondary metrics family (12 tests),True
+Stage 2 - A1,recall,0.04399323181049064,1.999960000799984e-05,5.9998800023999525e-05,Primary exploratory recall family (3 tests),True
+Stage 2 - A1,f1,-0.0016915742824789026,0.7682646347073059,0.7682646347073059,Secondary metrics family (12 tests),False
+Stage 2 - A1,roc_auc,0.002598873589815809,0.04685906281874363,0.1874362512749745,Secondary metrics family (12 tests),False
+Stage 2 - A2,accuracy,0.025559105431309903,0.0006199876002479951,0.0030999380012399756,Secondary metrics family (12 tests),True
+Stage 2 - A2,precision,0.01786390948952521,0.12889742205155896,0.3866922661546769,Secondary metrics family (12 tests),False
+Stage 2 - A2,recall,0.05752961082910313,1.999960000799984e-05,5.9998800023999525e-05,Primary exploratory recall family (3 tests),True
+Stage 2 - A2,f1,0.03667752442996752,5.999880002399952e-05,0.0003599928001439971,Secondary metrics family (12 tests),True
+Stage 2 - A2,roc_auc,0.030312663949662588,1.999960000799984e-05,0.0002399952000959981,Secondary metrics family (12 tests),True
+A1 - A2,accuracy,0.03258785942492004,1.999960000799984e-05,0.0002399952000959981,Secondary metrics family (12 tests),True
+A1 - A2,precision,0.06319836597380746,1.999960000799984e-05,0.0002399952000959981,Secondary metrics family (12 tests),True
+A1 - A2,recall,0.013536379018612488,0.2891742165156697,0.2891742165156697,Primary exploratory recall family (3 tests),False
+A1 - A2,f1,0.038369098712446426,1.999960000799984e-05,0.0002399952000959981,Secondary metrics family (12 tests),True
+A1 - A2,roc_auc,0.02771379035984678,1.999960000799984e-05,0.0002399952000959981,Secondary metrics family (12 tests),True

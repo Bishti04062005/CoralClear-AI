@@ -1,0 +1,44 @@
+{
+  "analysis": "Stage 4.11 paired permutation and bootstrap strengthening",
+  "test_samples": 1565,
+  "healthy_samples": 974,
+  "bleached_samples": 591,
+  "image_path_order_verified": true,
+  "csv_numpy_match_verified": true,
+  "bootstrap_resamples": 10000,
+  "permutations_per_pair_per_metric": 50000,
+  "random_seed": 411,
+  "confidence_level": 0.95,
+  "primary_endpoint": "bleached_coral_recall",
+  "primary_family": "three pairwise recall tests, Holm corrected",
+  "secondary_family": "accuracy, precision, F1 and ROC-AUC; 12 tests, Holm corrected",
+  "mcnemar_family": "three pairwise exact tests, Holm corrected",
+  "thresholds": {
+    "E1_CLAHE": 0.47,
+    "E2_LAB": 0.45,
+    "E3_DCP": 0.39
+  },
+  "observed_metrics": {
+    "E1_CLAHE": {
+      "accuracy": 0.8428115015974441,
+      "precision": 0.776,
+      "recall": 0.8206429780033841,
+      "f1": 0.7976973684210527,
+      "roc_auc": 0.9102884819173294
+    },
+    "E2_LAB": {
+      "accuracy": 0.8523961661341853,
+      "precision": 0.7752293577981652,
+      "recall": 0.8578680203045685,
+      "f1": 0.8144578313253011,
+      "roc_auc": 0.917520507822679
+    },
+    "E3_DCP": {
+      "accuracy": 0.8428115015974441,
+      "precision": 0.7633587786259542,
+      "recall": 0.8460236886632826,
+      "f1": 0.8025682182985555,
+      "roc_auc": 0.9124217818961354
+    }
+  }
+}

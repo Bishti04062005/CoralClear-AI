@@ -1,0 +1,33 @@
+{
+    "experiment": "E2_LAB",
+    "method": "Partial LAB chromaticity correction",
+    "correction_strength": 0.15,
+    "neutral_center": 128.0,
+    "preserved_channel": "L",
+    "corrected_channels": [
+        "A",
+        "B"
+    ],
+    "image_size": [
+        224,
+        224
+    ],
+    "total_images": 10419,
+    "split_summary": {
+        "train": {
+            "total": 7292,
+            "healthy": 4541,
+            "bleached": 2751
+        },
+        "validation": {
+            "total": 1562,
+            "healthy": 973,
+            "bleached": 589
+        },
+        "test": {
+            "total": 1565,
+            "healthy": 974,
+            "bleached": 591
+        }
+    }
+}

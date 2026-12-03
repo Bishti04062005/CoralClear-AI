@@ -1,0 +1,19 @@
+{
+    "analysis": "Stage 4.12 training model comparison",
+    "test_samples": 1565,
+    "healthy_samples": 974,
+    "bleached_samples": 591,
+    "thresholds": {
+        "Stage 2": 0.35,
+        "A1": 0.58,
+        "A2": 0.51
+    },
+    "bootstrap_resamples": 10000,
+    "permutation_resamples": 50000,
+    "bootstrap_seed": 412,
+    "permutation_seed": 413,
+    "primary_endpoint": "Recall; exploratory/post-hoc, not preregistered",
+    "permutation_method": "Paired Monte Carlo permutation by independently swapping model outputs within each test image",
+    "bootstrap_method": "Stratified paired bootstrap; 95% percentile confidence intervals",
+    "multiple_testing": "Holm correction separately for primary recall, secondary metrics, and McNemar tests"
+}

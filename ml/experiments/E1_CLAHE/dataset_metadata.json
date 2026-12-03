@@ -1,0 +1,35 @@
+{
+    "experiment": "E1_CLAHE",
+    "method": "LAB luminance channel CLAHE",
+    "clip_limit": 2.0,
+    "tile_grid_size": [
+        8,
+        8
+    ],
+    "image_size": [
+        224,
+        224
+    ],
+    "class_mapping": {
+        "0": "Healthy Hard Coral",
+        "1": "Bleached Hard Coral"
+    },
+    "split_summary": {
+        "train": {
+            "total": 7292,
+            "healthy": 4541,
+            "bleached": 2751
+        },
+        "validation": {
+            "total": 1562,
+            "healthy": 973,
+            "bleached": 589
+        },
+        "test": {
+            "total": 1565,
+            "healthy": 974,
+            "bleached": 591
+        }
+    },
+    "manifest": "ml\\experiments\\E1_CLAHE\\manifest.csv"
+}

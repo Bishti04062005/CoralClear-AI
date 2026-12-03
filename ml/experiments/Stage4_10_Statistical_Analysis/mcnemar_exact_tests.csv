@@ -1,0 +1,4 @@
+Comparison,First_Only_Correct,Second_Only_Correct,Discordant_Pairs,McNemar_Exact_P_Value,Holm_Adjusted_P_Value,Significant_At_0.05
+E1_CLAHE vs E2_LAB,54,69,123,0.20664710898494326,0.6087728716543126,False
+E1_CLAHE vs E3_DCP,74,74,148,1.0,1.0,False
+E2_LAB vs E3_DCP,68,53,121,0.20292429055143751,0.6087728716543126,False
