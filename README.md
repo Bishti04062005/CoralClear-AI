@@ -1,5 +1,15 @@
-# CoralClear AI
-### AI-Based Coral Reef Health Assessment
+# 🪸 CoralClear AI – AI-Powered Coral Reef Health Assessment
+
+**🌐 Live Demo:** [Launch CoralClear AI](https://coralclear-ai-2026.streamlit.app/)
+
+Explore the deployed application for AI-powered coral health classification using seven EfficientNetB0 model configurations.
+
+**Features:**
+- Healthy vs. Bleached Coral Classification
+- Seven-model comparison
+- Image enhancement experiments (CLAHE, LAB, DCP)
+- Research performance dashboard
+- Private model checkpoint integration using Hugging Face
 
 CoralClear AI is a research-oriented deep-learning application for assessing coral reef health from underwater images. It investigates EfficientNetB0-based classification, image enhancement experiments, statistical evaluation, and external validation.
 
